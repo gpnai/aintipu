@@ -1,23 +1,670 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="4gwhawLYRVvx7eXaZ-FAymuvUw9jK_cRb-GuMqQ-IGg" />
+  <title>2027 BYD 아토3 보험료 및 전기차 비교 견적 기준</title>
+  <meta name="description" content="2027년형 BYD 아토3(ATTO 3) 보험료 산정 구조와 손해율, 특약 할인율, 화재안심보험 제외 대비 및 자차 자기부담금 비교 견적 기준을 정리합니다." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="date" content="2026-12-26" data-auto-date="latest" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="2027 BYD 아토3 보험료 및 전기차 비교 견적 기준" />
+  <meta property="og:description" content="2027년형 BYD 아토3(ATTO 3) 보험료 산정 구조와 손해율, 특약 할인율, 화재안심보험 제외 대비 및 자차 자기부담금 비교 견적 기준을 정리합니다." />
+  <meta property="article:published_time" content="2026-12-26T00:00:00+09:00" />
+  <meta property="article:modified_time" content="2026-12-26T00:00:00+09:00" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f9fc;
+      --border: #d9e1ec;
+      --text: #1a202c;
+      --muted: #4a5568;
+      --accent: #0f4c81;
+      --warn-bg: #fff8eb;
+      --warn-border: #d97706;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      line-height: 1.68;
+      color: var(--text);
+      background: var(--bg);
+      word-break: keep-all;
+    }
+    .container { max-width: 920px; margin: 0 auto; padding: 24px 16px 48px; }
+    header { border-bottom: 2px solid var(--accent); padding-bottom: 16px; margin-bottom: 24px; }
+    .meta-bar { font-size: 0.9rem; color: var(--muted); margin-bottom: 8px; }
+    h1 { font-size: 1.85rem; line-height: 1.3; margin: 0 0 14px; color: #0b2545; }
+    h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-left: 10px; border-left: 4px solid var(--accent); color: #0b2545; }
+    h3 { font-size: 1.1rem; margin: 24px 0 8px; color: #163a5f; }
+    p { margin: 0 0 12px; }
+    ul, ol { margin: 0 0 14px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .bluf-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--accent);
+      padding: 16px 18px;
+      border-radius: 6px;
+      margin: 16px 0 24px;
+    }
+    .warn-box {
+      background: var(--warn-bg);
+      border: 1px solid #f3d19e;
+      border-left: 5px solid var(--warn-border);
+      padding: 14px 16px;
+      border-radius: 6px;
+      margin: 16px 0;
+      font-size: 0.96rem;
+    }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin-bottom: 28px;
+    }
+    nav.toc strong { display: block; margin-bottom: 8px; }
+    nav.toc ol { margin: 0; padding-left: 18px; columns: 1; }
+    nav.toc a { color: var(--accent); text-decoration: none; }
+    nav.toc a:hover { text-decoration: underline; }
+    .table-wrap { width: 100%; overflow-x: auto; margin: 14px 0 22px; border: 1px solid var(--border); border-radius: 6px; }
+    table { width: 100%; border-collapse: collapse; min-width: 560px; font-size: 0.93rem; }
+    caption {
+      text-align: left;
+      font-weight: 700;
+      padding: 10px 12px;
+      background: #eef3f9;
+      color: #0b2545;
+      border-bottom: 1px solid var(--border);
+    }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { background: var(--surface); font-weight: 600; white-space: nowrap; }
+    tr:last-child td { border-bottom: none; }
+    dl { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 14px 18px; margin: 14px 0 20px; }
+    dt { font-weight: 700; color: #0b2545; margin-top: 10px; }
+    dt:first-child { margin-top: 0; }
+    dd { margin: 4px 0 0 0; color: var(--text); }
+    .sim-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 20px;
+      background: #ffffff;
+    }
+    .sim-card h3 { margin-top: 0; }
+    .faq-item { border-bottom: 1px solid var(--border); padding: 12px 0; }
+    .faq-item:last-child { border-bottom: none; }
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    @media (min-width: 680px) {
+      h1 { font-size: 2.1rem; }
+      nav.toc ol { columns: 2; column-gap: 28px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "#webpage",
+        "name": "2027 BYD 아토3 보험료 및 전기차 비교 견적 기준",
+        "description": "2027년형 BYD 아토3(ATTO 3) 보험료 산정 구조와 손해율, 특약 할인율, 화재안심보험 제외 대비 및 자차 자기부담금 비교 견적 기준을 정리합니다.",
+        "inLanguage": "ko",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "mainEntity": {
+          "@id": "#article"
+        }
+      },
+      {
+        "@type": "Article",
+        "@id": "#article",
+        "headline": "2027 BYD 아토3 보험료 및 전기차 비교 견적 기준",
+        "description": "2027년형 BYD 아토3(ATTO 3) 보험료 산정 구조, 할인·할증 등급, 전기차 전용 특약, 실무 분쟁 기준 및 조건별 시뮬레이션 가이드",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "inLanguage": "ko",
+        "about": [
+          { "@type": "Thing", "name": "BYD 아토3 자동차보험료" },
+          { "@type": "Thing", "name": "전기차 보험 비교 견적" },
+          { "@type": "Thing", "name": "전기자동차 화재안심보험" },
+          { "@type": "Thing", "name": "자동차보험 표준약관" }
+        ],
+        "isPartOf": {
+          "@id": "#webpage"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "BYD 아토3 자동차보험료는 국산 전기차와 비교해 왜 차이가 나나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BYD 아토3는 차량 출고가 자체는 3,490만 원(2027년형 ATTO 3 Plus 기준)으로 합리적이지만, 대물배상 손해율과 수리 기간에 따른 대차료 부담이 국산 전기차보다 높아 보험료 체감이 다르게 나타납니다. 보험개발원 2026년 상반기 통계 기준 아토3 대물 손해율은 127.4%로 국산 전기차 평균(110%)보다 높고, 개별 차량모델등급 및 보험사별 손해율 적용 방식에 따라 최종 견적이 달라집니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "아토3는 2026년 7월 시행된 전기차 화재안심보험 보장을 받을 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BYD 코리아 판매 차량은 2026년 7월 1일 시행된 정부 보조금 보급사업 수행자 선정 평가에서 제외되어 전기자동차 화재안심보험(사고당 최대 150억 원 제3자 대물 보상) 자동 적용 대상에 포함되지 않습니다. 따라서 아토3 소유자는 주차·충전 중 대형 화재에 대비해 개인 자동차보험의 대물배상 한도를 최소 10억 원 이상으로 설정하는 것이 필수적입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "아토3 첫차 구매 시 부모님과 공동명의로 하면 무조건 보험료가 싸지나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "부모님 99%·자녀 1% 공동명의 후 경력이 많은 부모님을 기명피보험자로 지정하면 초기 납입 보험료는 낮아지지만, 자녀 나이가 어리면 운전자 범위 및 연령 특약 추가로 인하 폭이 줄어들고 사고 시 부모님 할인·할증 등급까지 함께 할증됩니다. 추후 단독명의 전환 시 취득세 추가 발생과 가입경력 인정자(최대 2명, 최대 3년) 별도 등록 여부를 반드시 따져봐야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "BYD 아토3 경미한 접촉사고나 하부 배터리 손상 시 자차 처리가 유리한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "수리비가 50만 원 이하인 경미한 사고는 최소 자기부담금 20만 원 공제와 향후 3년간 무사고 할인 제한·사고건수요율 할증을 고려할 때 자비 수리가 유리한 경우가 많습니다. 반면 고전압 블레이드 배터리 하부 충격 등 수백만 원 이상 수리비가 발생하면 자기부담금 상한(20% 기준 최대 50만 원)과 배터리 신품가액 보상 특약을 활용하는 자차 처리가 압도적으로 유리합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "대물배상 2억 원과 10억 원 중 아토3 차주는 어떤 한도를 선택해야 하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BYD 아토3는 대물배상 한도를 2억 원에서 10억 원으로 상향해도 연간 추가 보험료 부담이 통상 소액에 그치므로 10억 원 이상 설정이 실무상 유리합니다. 특히 공동주택 지하주차장 충전 중 화재나 고가 수입차 다중 추돌 시 2억 원 한도를 초과하는 손해액은 차주 개인 자산으로 배상해야 하므로 한도 여유를 확보해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "가족이나 지인이 내 아토3를 당일 바로 운전해야 할 때 보험 변경 효력은 언제 시작되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "기존 계약의 운전자 범위 변경이나 일반 단기운전자확대특약(임시운전자특약)은 신청·결제일 당일 24시(다음 날 0시)부터 효력이 개시되므로 당일 바로 운전하면 무보험 사고가 됩니다. 당일 즉시 운전이 필요하다면 보험사가 제공하는 실시간 임시운전자특약(영수 즉시 개시) 가능 여부를 확인하거나 운전자 본인이 원데이자동차보험에 직접 가입해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2026~2027년 개정 자동차보험 표준약관으로 사고 시 치료비와 합의금은 어떻게 달라지나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026년 9월 10일 이후 발생한 사고부터 상해등급 12~14급 경상환자가 8주를 초과해 치료받으려면 사고일로부터 7주 이내에 입증 서류를 제출해 자동차손해배상진흥원 전문의료인의 심사를 통과해야 합니다. 또한 향후치료비는 상해등급 1~11급 중상환자에게 객관적으로 필요한 경우로 한정되어 경상환자의 관행적 합의금 수령 구조가 크게 축소되었습니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="meta-bar">
+        기준 확인일: <time datetime="2026-12-26" data-auto-date="latest">2026-12-26</time> · 적용 대상: 2027년도 자동차보험 요율 및 개정 약관 기준
+      </div>
+      <h1>2027 BYD 아토3(ATTO 3) 보험료 산정 구조와 전기차 비교 견적 기준</h1>
+      <div class="bluf-box" role="region" aria-label="핵심 요약">
+        <strong>핵심 결론 요약 (Executive Summary)</strong>
+        <p>
+          2027년형 <strong>BYD 아토3(ATTO 3 Plus)</strong>는 공식 출고가 3,490만 원의 소형 전기 SUV로 차량가액은 국산 동급 전기차보다 낮지만, 2026년 상반기 기준 대물배상 손해율(127.4%)과 수리·대차 기간이 국산 전기차 평균보다 길어 자차·대물 요율 변동과 보험사별 인수 기준을 반드시 비교해야 합니다. 또한 2026년 7월 시행된 정부의 <strong>전기자동차 화재안심보험</strong> 적용 대상에서 BYD 차량이 제외되었으므로, 개인 자동차보험 가입 시 <strong>대물배상 10억 원 이상</strong>, <strong>배터리 신품가액 보상 특약</strong>, <strong>마일리지·UBI·첨단안전장치 할인</strong>을 함께 설계하는 것이 핵심입니다.
+        </p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="문서 목차">
+      <strong>문서 목차</strong>
+      <ol>
+        <li><a href="#sec1">BYD 아토3 차량 제원 및 보험료 결정 구조</a></li>
+        <li><a href="#sec2">연령·운전경력·할인할증 등급 원리 (2027 적용)</a></li>
+        <li><a href="#sec3">주요 할인특약 및 전기차 전용 특약 비교표</a></li>
+        <li><a href="#sec4">실무 분쟁·예외 기준 5대 체크포인트</a></li>
+        <li><a href="#sec5">2027년 적용 최신 법령 및 표준약관 변화</a></li>
+        <li><a href="#sec6">조건 변경 전·후 실전 시뮬레이션 3건</a></li>
+        <li><a href="#sec7">BYD 아토3 보험료 자주 묻는 질문 (FAQ)</a></li>
+      </ol>
     </nav>
+
     <main>
-      <h1>Home page</h1>
+      <article>
+        <section id="sec1">
+          <h2>1. BYD 아토3 차량 제원 및 보험료 결정 구조</h2>
+          <p>
+            BYD 아토3 자동차보험료는 3,490만 원 수준의 차량기준가액만으로 정해지지 않고, 보험개발원의 모델별 손상성·수리성 평가와 실제 사고 시 대물·대차 손해율 통계가 합산되어 결정됩니다. 특히 아토3는 60.48kWh LFP(리튬·인산·철) 블레이드 배터리를 탑재한 전륜구동 전기차로, 내연기관 소형 SUV와 달리 고전압 배터리 하부 손상 위험과 전용 부품 수급 기간이 보험 원가에 직접 반영됩니다.
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>BYD 아토3(ATTO 3) 연식·차량 기준 및 2026년 상반기 대물 손해율 비교 기준</caption>
+              <thead>
+                <tr>
+                  <th>구분 항목</th>
+                  <th>BYD 아토3 (ATTO 3)</th>
+                  <th>국산 전기차 평균 / 대표 모델</th>
+                  <th>수입 전기차 평균 / 비교</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>국내 출시 가격 변동</td>
+                  <td>2025년 기본 3,150만 / Plus 3,330만 원<br />2026년형 Plus 3,350만 원<br />2027년형 Plus <strong>3,490만 원</strong></td>
+                  <td>동급 소형 전기 SUV 기준 3,900만~4,300만 원대 (보조금 적용 시 실구매가 변동)</td>
+                  <td>수입 소형·중형 EV 기준 4,000만~6,000만 원대 이상</td>
+                </tr>
+                <tr>
+                  <td>배터리 및 핵심 사양</td>
+                  <td>60.48kWh LFP 블레이드 배터리<br />복합 321km / 저온 309km / V2L 3.3kW</td>
+                  <td>NCM·LFP 혼용, 국내 정비망·부품 재고 즉시 조달 구조</td>
+                  <td>고전압 모듈 단위 수리 비중 높음</td>
+                </tr>
+                <tr>
+                  <td>대물배상 손해율 (2026 상반기)</td>
+                  <td><strong>아토3: 127.4%</strong><br />(BYD 승용 4종 평균 168.0%)</td>
+                  <td>국산 EV 평균: <strong>110.0%</strong><br />(EV6 116.6%, 아이오닉 시리즈 115.6%)</td>
+                  <td>수입 EV 평균: <strong>103.0%</strong><br />(테슬라 모델Y 94.0%)</td>
+                </tr>
+                <tr>
+                  <td>평균 수리기간 및 대차 일수</td>
+                  <td>BYD 4종 평균 수리기간 <strong>9.8일</strong><br />대체 차량 렌트비 지급 평균 <strong>9.4일</strong></td>
+                  <td>국산 EV 평균 수리기간 <strong>5.3일</strong><br />대체 차량 렌트비 지급 평균 <strong>5.4일</strong></td>
+                  <td>수입 EV 평균 수리기간 <strong>8.2일</strong><br />대체 차량 렌트비 지급 평균 <strong>8.0일</strong></td>
+                </tr>
+                <tr>
+                  <td>차량모델등급 (1~26등급)</td>
+                  <td>[직접 확인 필요: 보험개발원 차량모델등급 조회]</td>
+                  <td>예시: 기아 EV3 중형 16등급, 아이오닉 5 중형 16등급 (2026년 4분기 기준)</td>
+                  <td>예시: 테슬라 모델3 5등급, 모델Y 8등급 (2026년 4분기 기준)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="warn-box">
+            <strong>유의 사항:</strong> 아토3의 세부 차량모델등급(1~26등급)과 개인 조건별 확정 원 단위 견적은 분기별 통계 및 보험사별 손해율 정책에 따라 상시 변동되므로, 가입 전 <strong>[직접 확인 필요: 보험개발원 차량모델등급 조회]</strong> 및 <strong>[직접 확인 필요: 손해보험협회 보험다모아 비교 견적]</strong>에서 본인 조건으로 직접 산출해야 합니다.
+          </div>
+        </section>
+
+        <section id="sec2">
+          <h2>2. 연령·운전경력·할인할증 등급 원리 (2027년 적용)</h2>
+          <p>
+            자동차보험료는 기본보험료에 특약요율, 가입자특성요율(가입경력요율과 교통법규위반경력요율), 특별요율, 우량할인·불량할증요율, 사고건수별 특성요율을 차례로 곱해 산정됩니다. 동일 차량인 BYD 아토3를 운전하더라도 운전자의 나이와 가입경력 인정 기간, 직전 3년간 사고 유무에 따라 최종 보험료는 2배 이상 차이날 수 있습니다.
+          </p>
+
+          <dl>
+            <dt>자동차보험료 기본 산정 구조 (금융감독원 신고 자동차보험요율서 기준)</dt>
+            <dd>납입 보험료 = 기본보험료 × 특약요율(운전자범위·연령한정 등) × 가입자특성요율(보험가입경력요율 ± 교통법규위반경력요율) × 특별요율(차량모델등급 등) × 우량할인·불량할증요율(1~29등급) × 사고건수별 특성요율(직전 3년 사고건수)</dd>
+            <dt>우량할인·불량할증 등급 체계 (1Z~29Z / 29P)</dt>
+            <dd>최초 가입자는 <strong>11Z 등급</strong>으로 시작하며, 1년간 무사고로 갱신하면 1등급씩 올라 <strong>최고 29P(장기무사고 보호등급)</strong>까지 할인됩니다. 반대로 사고가 발생하면 사고점수 1점당 1등급씩 하락해 <strong>최저 1Z 등급</strong>까지 할증됩니다. 2027년 1월 1일 책임개시 계약부터 각 손해보험사의 등급별 적용률이 개편 적용되며, 통상 11Z는 약 73~80%대, 1Z는 약 180~200%대, 29P는 약 30% 내외의 적용률 구간을 보입니다.</dd>
+            <dt>운전자 연령 한정 및 범위 특약 효과</dt>
+            <dd>금융감독원 안내 사례 기준으로 '누구나 운전·전연령' 조건에서 <strong>'기명피보험자 1인 한정(약 19.4% 절감)'</strong>과 <strong>'적정 연령 한정(약 33.3% 절감)'</strong>을 함께 적용하면 약 46.2% 수준의 기본 요율 절감 효과가 발생합니다. 단, 아토3를 배우자나 가족과 공유할 때 운전자 범위에서 제외된 사람이 운전하다 사고를 내면 대인배상Ⅰ(책임보험)을 제외한 모든 보상이 면책됩니다.</dd>
+            <dt>보험가입경력 인정제도 (최대 3년 · 계약당 최대 2명)</dt>
+            <dd>본인 명의 보험 가입 이력이 없더라도 가족(부모·배우자 등) 자동차보험의 종피보험자(가입경력 인정대상자)로 등록된 기간, 군 운전병 복무, 관공서·법인체 순수 운전직, 장기렌터카 임차인 본인 운전기간, 해외 보험 가입기간(피보험자 기재)을 합산해 <strong>최대 3년</strong>까지 경력을 인정받을 수 있습니다. 특히 해당 기간 전체 피보험자가 무사고이면 무사고 경력까지 함께 인정됩니다.</dd>
+          </dl>
+        </section>
+
+        <section id="sec3">
+          <h2>3. 주요 할인특약 및 전기차 전용 특약 비교표</h2>
+          <p>
+            BYD 아토3처럼 수리비·손해율 변동성이 큰 전기차는 일반 할인특약(마일리지·UBI·첨단안전장치·자녀할인)의 중복 적용으로 기본 보험료를 낮추는 동시에, 배터리와 충전 위험을 방어하는 전기차 전용 특약을 선별해 결합해야 합니다. 평가 대상이 서로 다른 할인특약은 중복 적용되지만, 안전운전 앱(UBI) 계열 특약끼리는 한 가지만 선택할 수 있습니다.
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>2026~2027년 주요 손해보험사 자동차보험 할인특약 및 전기차 전용 특약 비교</caption>
+              <thead>
+                <tr>
+                  <th>특약 구분</th>
+                  <th>적용 요건 및 핵심 기준</th>
+                  <th>통상 할인율 / 보장 범위</th>
+                  <th>중복 제한 및 실무 주의점</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>마일리지 (주행거리) 특약</td>
+                  <td>연간 환산 주행거리 기준 구간별 후정산 (승용 전기차 우대 구간 운영 보험사 다수)</td>
+                  <td>연 1,000km 이하 최대 40~45.9%<br />연 5,000km 이하 약 23~30%<br />연 10,000km 이하 약 12~18%</td>
+                  <td>2022년 4월부터 자동 가입 원칙이나 <strong>최초·최종 계기판 사진 미제출 시 환급 0원</strong> (초과 주행 시 할증 없음)</td>
+                </tr>
+                <tr>
+                  <td>UBI 안전운전 할인 (티맵·네이버 등)</td>
+                  <td>티맵·네이버지도·카카오내비(최근 6개월 500km 이상) 또는 커넥티드카 점수 충족(통상 70~95점 이상)</td>
+                  <td>점수·연령·범위에 따라 약 0.3% ~ 27.3%(일부 31.6% 구간 신설)</td>
+                  <td><strong>UBI 계열 특약 간 중복 불가(택1)</strong>, 기명피보험자 점수만 인정, 자녀운전자 한정 제외 경우 존재</td>
+                </tr>
+                <tr>
+                  <td>첨단안전장치 (ADAS) 할인</td>
+                  <td>긴급제동장치(AEB), 차선이탈방지(LDWS) 등 <strong>신차 출고 시 기본·옵션 장착</strong></td>
+                  <td>장착 장치 수·연령·차령에 따라 약 0.1% ~ 24.1%</td>
+                  <td>사후 장착 불인정 원칙, 아토3 기본 ADAS 사양의 보험사별 인정 항목 사전 확인 필수</td>
+                </tr>
+                <tr>
+                  <td>자녀·태아 할인 특약</td>
+                  <td>임신 중(태아) 또는 만 12~18세 이하(보험사별 상이) 자녀 보유, 주로 부부·1인 한정 대상</td>
+                  <td>자녀 수·연령별 약 0.6% ~ 17%(일부 24%대)</td>
+                  <td>가장 어린 자녀의 만 나이 기준, 자녀운전자 한정 특약 가입 시 적용 제외 유의</td>
+                </tr>
+                <tr>
+                  <td>블랙박스 · 대중교통 할인</td>
+                  <td>블랙박스 장착 사진 제출 / 청약 전 3개월 대중교통 이용실적 충족</td>
+                  <td>블랙박스 약 0.7~10%<br />대중교통 약 7~10% 내외</td>
+                  <td>블랙박스 특약은 차령 10년 이상 제외·앱형 기록장치 불가 등 보험사별 제한 확인</td>
+                </tr>
+                <tr>
+                  <td>배터리 신품가액 보상 특약 (EV 전용)</td>
+                  <td>자기차량손해 가입 차량(보통 연식 10년 이하)의 구동용 배터리 사고 파손 교체 시</td>
+                  <td>새 부품 교체 시 <strong>감가상각 금액 공제 없이 신품 기준 보상</strong> (차량가액 한도 내)</td>
+                  <td>배터리 자연 노후·성능 저하 교체는 보상 제외, 하부 충격 단독사고 담보 연동 여부 확인</td>
+                </tr>
+                <tr>
+                  <td>충전 중 위험 · 초과수리비용 · 견인확대</td>
+                  <td>충전설비 이용 중 화재·폭발·감전 사고 / 수리비 차량가액 초과 시 / 방전 시 긴급견인</td>
+                  <td>충전 중 상해·위험 보장 / 차량가액의 예: 130% 초과수리비 지원 / 견인 60~100km 확대</td>
+                  <td>기본 긴급견인은 10km 내외여서 충전소 이동을 위해 <strong>견인거리 확대 특약</strong> 필수 점검</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="sec4">
+          <h2>4. 실무 분쟁·예외 기준 5대 체크포인트</h2>
+          <p>
+            BYD 아토3 보험 가입 및 사고 처리 단계에서 가장 빈번한 분쟁은 차량기준가액 산정, 공동명의 경력 인정 착오, 자차 자기부담금과 물적할증 기준 오해, 수입·전용 부품 수리에 따른 대차료, 그리고 배서(중도 변경) 효력 개시 시점 미숙지에서 발생합니다.
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>BYD 아토3 실무 분쟁·예외 기준 5대 체크포인트 요약</caption>
+              <thead>
+                <tr>
+                  <th>분쟁·예외 영역</th>
+                  <th>실무 기준 및 작동 원리</th>
+                  <th>차주 주의사항 및 대응 방안</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>① 트림·연식별 차량기준가액</td>
+                  <td>보험개발원이 분기별로 산정하는 차량기준가액표가 자차 보상 한도의 기준이 되며, 2025년형(3,150만/3,330만 원)·2026년형(3,350만 원)·2027년형(3,490만 원) 및 취득 시 할인액·보조금과 무관하게 <strong>기준가액표상 연식·사양</strong>으로 평가됩니다.</td>
+                  <td>신차 출고 직후 부속품·선팅 등은 기본 기준가액에 포함되지 않으므로 고가 추가 장착물은 별도 부속품 특약 고지 필요.</td>
+                </tr>
+                <tr>
+                  <td>② 단독 vs 공동명의 경력 인정</td>
+                  <td>자동차등록원부상 지분 비율(99:1 vs 50:50)은 보험료를 결정하지 않으며, <strong>누구를 기명피보험자로 지정하느냐</strong>가 요율을 결정합니다. 공동명의라도 자녀가 기명피보험자면 할인 효과가 없고, 부모 기명 시 사고가 나면 부모의 등급도 할증됩니다.</td>
+                  <td>부모 기명·공동명의 시 반드시 자녀를 <strong>가입경력 인정대상자(최대 2명)</strong>로 별도 등록해야 추후 단독명의 전환 시 최대 3년 경력 인정 가능. (단, 단독 전환 시 지분 이전 취득세·증여세 검토 필요)</td>
+                </tr>
+                <tr>
+                  <td>③ 자차 자기부담금 20% 및 한도</td>
+                  <td>자기부담금 20%(물적할증 200만 원 기준) 선택 시 <strong>최소 20만 원 ~ 최대 50만 원</strong> 범위가 적용됩니다(30% 선택 시 통상 30만~100만 원). 수리비 50만 원이면 20%(10만 원)가 아닌 최소 20만 원을 부담합니다.</td>
+                  <td>물적할증기준(200만 원) 이하 1건 사고는 등급(0.5점)이 유지되더라도 <strong>사고건수별 특성요율</strong>로 3년간 무사고 할인 제한 또는 보험료 상승이 발생하므로, 갱신 전 '환입' 여부를 손익 비교해야 함.</td>
+                </tr>
+                <tr>
+                  <td>④ 수입·전용부품 수리 및 대차료</td>
+                  <td>아토3 등 BYD 차량은 모듈·어셈블리 단위 교체 비중과 부품 수급 기간으로 인해 평균 수리 기간(약 9.8일)이 길어, 피해자 차량 대차(렌트) 및 교통비 지급액이 높아 대물 손해율 상승 원인이 됩니다.</td>
+                  <td>자차 수리 기간 중 내 차의 렌트비가 필요하면 '대차료(렌터카) 지원 특약' 별도 가입 여부를 확인해야 함(일반 자차는 수리비만 보상).</td>
+                </tr>
+                <tr>
+                  <td>⑤ 중도 변경(배서) 효력 시점</td>
+                  <td>일반 담보 추가, 운전자 범위·연령 변경, 일반 단기운전자확대특약은 <strong>배서 기준일 당일 24시(익일 0시)</strong>부터 효력이 발생합니다. 반면 신차·최초 가입 차량(인도 후 10일 이내), 차량대체, 실시간 임시운전자특약은 <strong>영수·승인 즉시</strong> 효력이 개시됩니다.</td>
+                  <td>당일 타인 운전 전 반드시 보험사 앱에서 '실시간' 적용 상품인지 익일 0시 적용인지 확인하고, 불가능하면 운전자가 직접 원데이보험 가입.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="sec5">
+          <h2>5. 2027년 적용 최신 법령 및 표준약관 변화</h2>
+          <p>
+            2026년 하반기부터 순차 시행되어 2027년도 계약과 사고 처리에 전면 반영되는 핵심 제도 변화는 '경상환자 8주룰 및 향후치료비 개편', '약물운전 처벌·사고부담금 강화', 그리고 '전기자동차 화재안심보험의 브랜드별 적용 격차'입니다.
+          </p>
+
+          <ul>
+            <li><strong>「자동차손해배상 보장법」 및 시행령 · 금융감독원 「자동차보험 표준약관」 (경상환자 8주룰 및 향후치료비):</strong> 2026년 9월 10일 이후 발생한 사고부터 상해등급 12~14급 경상환자(단순 염좌·타박상 등)가 8주를 초과해 치료받으려면 사고일로부터 7주 이내에 진단서·진료기록부 등을 제출해 자동차손해배상진흥원 전문의료인의 치료 필요성 심사를 통과해야 합니다(임산부·7세 이하 영유아 등 제외). 또한 2026년 10월 25일 이후 책임개시 계약부터 향후치료비는 상해등급 1~11급 중상환자에게 객관적으로 인정되는 비용으로 한정됩니다.</li>
+            <li><strong>경상환자 본인 과실 상당 치료비 상계:</strong> 12~14급 상해를 입은 운전자는 대인배상Ⅰ 한도(12급 기준 부상 한도 120만 원 등)를 초과하는 치료비 중 본인 과실 비율에 해당하는 금액을 본인이 부담(또는 본인 자손·자상 담보 처리)해야 합니다.</li>
+            <li><strong>개정 「도로교통법」(2026년 4월 2일 시행) 및 약물운전 사고부담금:</strong> 마약·향정신성의약품 등 약물 영향으로 정상 운전이 어려운 상태에서 운전 시 법정형이 5년 이하 징역 또는 2천만 원 이하 벌금으로 상향되고 약물 측정 불응죄가 신설되었습니다. 음주·무면허·마약·약물운전 사고 시 표준약관상 대인Ⅰ 전액 및 대물 의무가입금액(2천만 원) 초과 손해 5,000만 원 등 거액의 사고부담금이 피보험자에게 부과됩니다.</li>
+            <li><strong>기후에너지환경부 「전기자동차 화재안심보험」(2026년 7월 1일 시행):</strong> 최초 등록 후 10년 이내 전기차의 주차·충전 중 화재로 인한 제3자 대물 피해를 원인 규명 전 선보상(사고당 최대 150억 원, 연간 450억 원)하는 제도입니다. 다만 <strong>보급사업 수행자 평가에서 탈락한 BYD 코리아 판매 차량은 보조금과 함께 화재안심보험 보장 대상에서도 제외</strong>되었으므로, 아토3 차주는 개인 자동차보험 대물배상 한도를 최대로 확보해야 합니다.</li>
+          </ul>
+        </section>
+
+        <section id="sec6">
+          <h2>6. 조건 변경 전·후 실전 시뮬레이션 3건</h2>
+          <p>
+            특정 개인과 보험사에 따라 기본 원 단위 보험료가 다르므로, 아래 3가지 실전 시뮬레이션은 금융감독원 공식 사례 비율 및 표준약관 산식에 기반한 <strong>기준 요율 지수(100.0)</strong>와 <strong>실제 자기부담금 산식</strong>으로 전·후 차이를 비교합니다.
+          </p>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 1: 만 28세 첫차 운전자 — 가입경력 인정제도 등록 전 vs 후</h3>
+            <p>
+              <strong>전제 조건:</strong> 만 28세 운전자가 2027년형 BYD 아토3 Plus를 본인 단독 명의로 처음 출고하여 11Z 등급으로 가입. 기존에 부모님 명의 차량 자동차보험에서 3년간 종피보험자(운전자 범위 포함 및 가입경력 인정대상자 등록)로 무사고 운전한 경력이 있는 경우와 미등록·경력 전무 경우를 비교합니다.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <caption>시뮬레이션 1 — 첫차 가입경력 인정 전·후 요율 지수 및 절감 효과 비교 (금융감독원 안내 사례 기준)</caption>
+                <thead>
+                  <tr>
+                    <th>비교 항목</th>
+                    <th>경력 미인정 (신규 0년)</th>
+                    <th>군 운전병·장기렌트 3년 합산</th>
+                    <th>부모 보험 종피보험자 3년 무사고</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>인정 경력 및 등급</td>
+                    <td>가입경력 0년 / 11Z</td>
+                    <td>운전경력 3년 인정 / 11Z</td>
+                    <td>운전경력 3년 + 무사고 3년 인정</td>
+                  </tr>
+                  <tr>
+                    <td>보험료 상대 지수</td>
+                    <td><strong>100.0</strong> (기준)</td>
+                    <td><strong>약 71.1</strong> (약 28.9% 절감)</td>
+                    <td><strong>약 53.9</strong> (약 46.1% 절감)</td>
+                  </tr>
+                  <tr>
+                    <td>실무 핵심 포인트</td>
+                    <td>초기 가입자 할증 요율 전액 적용</td>
+                    <td>병적증명서 또는 임대차계약서·납입증명서 제출 필요</td>
+                    <td>사전 미등록 시에도 과거 증권 확인으로 <strong>사후 환급 신청 가능</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 2: 아토3 대물배상 2억 원 vs 10억 원 설정 — 화재·다중추돌 배상 한도 비교</h3>
+            <p>
+              <strong>전제 조건:</strong> BYD 아토3는 정부의 전기자동차 화재안심보험 자동 적용 대상이 아니므로, 공동주택 지하주차장 완속 충전 중 인접 차량 4대 및 설비 피해(총 손해액 6억 원 가정) 또는 고속도로 고가 수입차 다중 추돌(총 손해액 4.5억 원 가정) 시 대물 한도별 차주 자비 부담을 비교합니다.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <caption>시뮬레이션 2 — 대물배상 2억 원 vs 10억 원 설정 시 추가 비용 및 배상 한도 차이</caption>
+                <thead>
+                  <tr>
+                    <th>비교 항목</th>
+                    <th>대물배상 2억 원 가입</th>
+                    <th>대물배상 10억 원 가입</th>
+                    <th>차이 및 실익 분석</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>연간 추가 보험료 체감</td>
+                    <td>기준 (지수 100.0)</td>
+                    <td>통상 <strong>연간 약 1~2만 원 내외</strong> 추가 (약 +1~2%p)</td>
+                    <td>소액 비용으로 한도 8억 원 증액</td>
+                  </tr>
+                  <tr>
+                    <td>화재안심보험 연계 여부</td>
+                    <td>BYD 차량 미적용 (0원)</td>
+                    <td>BYD 차량 미적용 (0원)</td>
+                    <td>제3자 대물 배상은 전적으로 개인 보험 대물 한도에 의존</td>
+                  </tr>
+                  <tr>
+                    <td>피해액 6억 원 사고 발생 시</td>
+                    <td>보험사 2억 원 지급 / <strong>차주 자비 4억 원 배상</strong></td>
+                    <td>보험사 6억 원 전액 지급 / <strong>차주 자비 0원</strong></td>
+                    <td>화재·대형 다중추돌 시 가계 파산 리스크 차단</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-card">
+            <h3>시뮬레이션 3: 특약 중복 할인 지수 및 자차 자기부담금(20%·20만~50만 원) 손익분기점</h3>
+            <p>
+              <strong>전제 조건:</strong> 35세 이상, 부부 한정, 무사고(15Z 이상) 운전자가 BYD 아토3의 ① 특약 조합(마일리지 8,000km 이하 + 티맵 UBI 95점 이상 + 첨단안전장치) 적용 전·후 할인 지수와, ② 물적사고 할증기준금액 200만 원·자기부담금 20%(최소 20만~최대 50만 원) 조건에서 수리비 구간별 손익을 비교합니다.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <caption>시뮬레이션 3-A — 주요 할인특약 중복 적용 전·후 보험료 지수 시뮬레이션 (통상 범위 예시)</caption>
+                <thead>
+                  <tr>
+                    <th>적용 단계</th>
+                    <th>포함 특약 구성</th>
+                    <th>추정 할인율 합산 (곱연산 예시)</th>
+                    <th>보험료 상대 지수</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>할인특약 미적용</td>
+                    <td>부부 한정·연령 한정 기본 적용 상태</td>
+                    <td>0%</td>
+                    <td><strong>100.0</strong></td>
+                  </tr>
+                  <tr>
+                    <td>출고·안전장치 반영</td>
+                    <td>첨단안전장치(예: 8% 가정) + 블랙박스(예: 3% 가정)</td>
+                    <td>약 10.8% 사전 할인</td>
+                    <td><strong>약 89.2</strong></td>
+                  </tr>
+                  <tr>
+                    <td>UBI + 마일리지 결합</td>
+                    <td>위 조건 + 티맵 95점(예: 20% 가정) + 주행 8,000km 이하 후정산(예: 22% 가정)</td>
+                    <td>사전 약 28.6% 할인 후, 만기 시 22% 추가 환급</td>
+                    <td>최종 실질 지수 <strong>약 55.7</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <caption>시뮬레이션 3-B — 아토3 자차 수리비 구간별 자기부담금 및 물적할증 분기점 (20% · 20만~50만 원 · 할증기준 200만 원)</caption>
+                <thead>
+                  <tr>
+                    <th>자차 수리비 발생액</th>
+                    <th>자기부담금 (20% 계산 vs 한도 적용)</th>
+                    <th>보험사 실지급액</th>
+                    <th>사고점수 및 3년 할증 영향 · 처리 전략</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>50만 원 (범퍼 경미 긁힘)</td>
+                    <td>20%는 10만 원 → <strong>최소 20만 원 적용</strong></td>
+                    <td>30만 원</td>
+                    <td>등급 유지(0.5점)이나 3년간 무사고 할인 제한·사고건수요율 상승 고려 시 <strong>자비 처리 유리 가능성 높음</strong></td>
+                  </tr>
+                  <tr>
+                    <td>150만 원 (도어·센서 교환)</td>
+                    <td>20% 계산값 그대로 <strong>30만 원</strong></td>
+                    <td>120만 원</td>
+                    <td>등급 유지(0.5점), 건수요율로 3년 소폭 인상 가능하나 실질 혜택 120만 원으로 <strong>보험 처리 vs 환입 비교</strong></td>
+                  </tr>
+                  <tr>
+                    <td>400만 원 (전면 센서·하부 수리)</td>
+                    <td>20%는 80만 원 → <strong>최대 50만 원 상한 적용</strong></td>
+                    <td>350만 원</td>
+                    <td>200만 원 초과로 <strong>1점(1등급 하락) + 할증</strong> 발생하나 자비 부담 불가 수준이므로 <strong>자차 처리 필수</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="sec7">
+          <h2>7. BYD 아토3 보험료 자주 묻는 질문 (FAQ)</h2>
+
+          <div class="faq-item">
+            <h3>BYD 아토3 자동차보험료는 국산 전기차와 비교해 왜 차이가 나나요?</h3>
+            <p>
+              BYD 아토3는 차량 출고가 자체는 3,490만 원(2027년형 ATTO 3 Plus 기준)으로 합리적이지만, 대물배상 손해율과 수리 기간에 따른 대차료 부담이 국산 전기차보다 높아 보험료 체감이 다르게 나타납니다. 보험개발원 2026년 상반기 통계 기준 아토3 대물 손해율은 127.4%로 국산 전기차 평균(110%)보다 높고, 개별 차량모델등급 및 보험사별 손해율 적용 방식에 따라 최종 견적이 달라집니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>아토3는 2026년 7월 시행된 전기차 화재안심보험 보장을 받을 수 있나요?</h3>
+            <p>
+              BYD 코리아 판매 차량은 2026년 7월 1일 시행된 정부 보조금 보급사업 수행자 선정 평가에서 제외되어 전기자동차 화재안심보험(사고당 최대 150억 원 제3자 대물 보상) 자동 적용 대상에 포함되지 않습니다. 따라서 아토3 소유자는 주차·충전 중 대형 화재에 대비해 개인 자동차보험의 대물배상 한도를 최소 10억 원 이상으로 설정하는 것이 필수적입니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>아토3 첫차 구매 시 부모님과 공동명의로 하면 무조건 보험료가 싸지나요?</h3>
+            <p>
+              부모님 99%·자녀 1% 공동명의 후 경력이 많은 부모님을 기명피보험자로 지정하면 초기 납입 보험료는 낮아지지만, 자녀 나이가 어리면 운전자 범위 및 연령 특약 추가로 인하 폭이 줄어들고 사고 시 부모님 할인·할증 등급까지 함께 할증됩니다. 추후 단독명의 전환 시 취득세 추가 발생과 가입경력 인정자(최대 2명, 최대 3년) 별도 등록 여부를 반드시 따져봐야 합니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>BYD 아토3 경미한 접촉사고나 하부 배터리 손상 시 자차 처리가 유리한가요?</h3>
+            <p>
+              수리비가 50만 원 이하인 경미한 사고는 최소 자기부담금 20만 원 공제와 향후 3년간 무사고 할인 제한·사고건수요율 할증을 고려할 때 자비 수리가 유리한 경우가 많습니다. 반면 고전압 블레이드 배터리 하부 충격 등 수백만 원 이상 수리비가 발생하면 자기부담금 상한(20% 기준 최대 50만 원)과 배터리 신품가액 보상 특약을 활용하는 자차 처리가 압도적으로 유리합니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>대물배상 2억 원과 10억 원 중 아토3 차주는 어떤 한도를 선택해야 하나요?</h3>
+            <p>
+              BYD 아토3는 대물배상 한도를 2억 원에서 10억 원으로 상향해도 연간 추가 보험료 부담이 통상 소액에 그치므로 10억 원 이상 설정이 실무상 유리합니다. 특히 공동주택 지하주차장 충전 중 화재나 고가 수입차 다중 추돌 시 2억 원 한도를 초과하는 손해액은 차주 개인 자산으로 배상해야 하므로 한도 여유를 확보해야 합니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>가족이나 지인이 내 아토3를 당일 바로 운전해야 할 때 보험 변경 효력은 언제 시작되나요?</h3>
+            <p>
+              기존 계약의 운전자 범위 변경이나 일반 단기운전자확대특약(임시운전자특약)은 신청·결제일 당일 24시(다음 날 0시)부터 효력이 개시되므로 당일 바로 운전하면 무보험 사고가 됩니다. 당일 즉시 운전이 필요하다면 보험사가 제공하는 실시간 임시운전자특약(영수 즉시 개시) 가능 여부를 확인하거나 운전자 본인이 원데이자동차보험에 직접 가입해야 합니다.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>2026~2027년 개정 자동차보험 표준약관으로 사고 시 치료비와 합의금은 어떻게 달라지나요?</h3>
+            <p>
+              2026년 9월 10일 이후 발생한 사고부터 상해등급 12~14급 경상환자가 8주를 초과해 치료받으려면 사고일로부터 7주 이내에 입증 서류를 제출해 자동차손해배상진흥원 전문의료인의 심사를 통과해야 합니다. 또한 향후치료비는 상해등급 1~11급 중상환자에게 객관적으로 인정되는 비용으로 한정되어 경상환자의 관행적 합의금 수령 구조가 크게 축소되었습니다.
+            </p>
+          </div>
+        </section>
+      </article>
     </main>
-  </body>
+
+    <footer>
+      <p>
+        <strong>정보 고지 및 면책 안내:</strong> 본 문서는 <time datetime="2026-12-26" data-auto-date="latest">2026-12-26</time> 기준 공개된 법령·공식 통계·자동차보험 표준약관을 바탕으로 작성된 순수 정보 안내 자료이며, 특정 보험상품의 가입 권유나 확정 견적 산출을 대체하지 않습니다. 실제 납입 보험료, 차량모델등급, 특약별 세부 할인율 및 인수 조건은 가입자의 개인 정보와 책임개시일 기준 보험사 상품공시에 따라 달라집니다.
+      </p>
+      <p>
+        <strong>공식 참고 출처:</strong> 자동차손해배상 보장법 및 동법 시행령 · 도로교통법(2026년 4월 2일 시행 개정법) · 금융위원회 및 금융감독원 자동차보험 표준약관(2026년 8~10월 개정 및 2027년 적용 기준) · 보험개발원 차량모델등급 제도 및 자동차보험 차량기준가액표 · 보험개발원 2026년 상반기 전기차 대물배상 손해율 통계(국회 제출 자료) · 기후에너지환경부 전기자동차 화재안심보험 제도 안내 · 손해보험협회 자동차보험 공시 기준
+      </p>
+    </footer>
+  </div>
+</body>
 </html>
